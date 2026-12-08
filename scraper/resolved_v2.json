@@ -1040,7 +1040,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-08T15:22:44+00:00",
+  "at": "2026-12-08T17:24:58+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -3460,7 +3460,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-08T15:22:44+00:00",
+  "at": "2026-12-08T17:24:58+00:00",
   "configs": [
    {
     "ats": "greenhouse",
@@ -5102,8 +5102,13 @@
   "configs": []
  },
  "Readystate": {
-  "at": "2026-12-01T16:20:23+00:00",
-  "configs": []
+  "at": "2026-12-08T17:24:58+00:00",
+  "configs": [
+   {
+    "ats": "greenhouse",
+    "token": "readystate"
+   }
+  ]
  },
  "Realty Income Corporation": {
   "at": "2026-12-04T05:29:15+00:00",
@@ -6328,7 +6333,7 @@
   "configs": []
  },
  "Waterfall Asset Management": {
-  "at": "2026-12-01T16:20:23+00:00",
+  "at": "2026-12-08T17:24:58+00:00",
   "configs": []
  },
  "Waterfront International": {
