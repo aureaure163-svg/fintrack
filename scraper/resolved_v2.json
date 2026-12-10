@@ -944,13 +944,9 @@
   "configs": []
  },
  "Battery Ventures": {
-  "at": "2026-11-12T18:54:00+00:00",
-  "configs": [
-   {
-    "ats": "greenhouse",
-    "token": "batteryventures"
-   }
-  ]
+  "at": "2026-12-10T19:49:23+00:00",
+  "configs": [],
+  "note": "aucune offre"
  },
  "Bayerische Landesbank": {
   "at": "2026-12-03T20:22:59+00:00",
@@ -1036,7 +1032,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-10T17:52:52+00:00",
+  "at": "2026-12-10T19:49:23+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -3456,7 +3452,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-10T17:52:52+00:00",
+  "at": "2026-12-10T19:49:23+00:00",
   "configs": [
    {
     "ats": "greenhouse",
