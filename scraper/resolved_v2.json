@@ -1032,7 +1032,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-10T19:49:23+00:00",
+  "at": "2026-12-10T23:39:08+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -3451,7 +3451,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-10T21:37:37+00:00",
+  "at": "2026-12-10T23:39:08+00:00",
   "configs": [
    {
     "ats": "greenhouse",
@@ -4791,8 +4791,13 @@
   "configs": []
  },
  "Polymer Capital": {
-  "at": "2026-12-03T20:22:59+00:00",
-  "configs": []
+  "at": "2026-12-10T23:39:08+00:00",
+  "configs": [
+   {
+    "ats": "workable",
+    "token": "polymer-capital"
+   }
+  ]
  },
  "Port Adhoc": {
   "at": "2026-12-04T05:29:15+00:00",
@@ -5899,9 +5904,13 @@
   "configs": []
  },
  "The McLean Group": {
-  "at": "2026-12-03T20:22:59+00:00",
-  "configs": [],
-  "note": "aucune offre"
+  "at": "2026-12-10T23:39:08+00:00",
+  "configs": [
+   {
+    "ats": "workable",
+    "token": "the-mclean-group"
+   }
+  ]
  },
  "The Social Hub (B Corp™)": {
   "at": "2026-12-04T00:01:33+00:00",
@@ -6434,9 +6443,13 @@
   "configs": []
  },
  "Woozle Research": {
-  "at": "2026-12-03T20:22:59+00:00",
-  "configs": [],
-  "note": "aucune offre"
+  "at": "2026-12-10T23:39:08+00:00",
+  "configs": [
+   {
+    "ats": "workable",
+    "token": "woozle-research"
+   }
+  ]
  },
  "Worldline": {
   "at": "2026-12-04T00:01:33+00:00",
