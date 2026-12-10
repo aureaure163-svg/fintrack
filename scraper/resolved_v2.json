@@ -32,13 +32,9 @@
   "configs": []
  },
  "ABC arbitrage": {
-  "at": "2026-11-12T18:26:17+00:00",
-  "configs": [
-   {
-    "ats": "greenhouse",
-    "token": "abc"
-   }
-  ]
+  "at": "2026-12-10T06:00:42+00:00",
+  "configs": [],
+  "note": "aucune offre"
  },
  "ABG Sundal Collier": {
   "at": "2026-12-04T00:01:33+00:00",
@@ -1040,7 +1036,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-10T03:58:15+00:00",
+  "at": "2026-12-10T06:00:42+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -3460,7 +3456,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-10T03:58:15+00:00",
+  "at": "2026-12-10T06:00:42+00:00",
   "configs": [
    {
     "ats": "greenhouse",
