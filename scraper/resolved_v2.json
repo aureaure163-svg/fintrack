@@ -32,9 +32,8 @@
   "configs": []
  },
  "ABC arbitrage": {
-  "at": "2026-12-10T06:00:42+00:00",
-  "configs": [],
-  "note": "aucune offre"
+  "at": "2026-12-17T13:19:09+00:00",
+  "configs": []
  },
  "ABG Sundal Collier": {
   "at": "2026-12-11T02:00:12+00:00",
@@ -1028,7 +1027,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-17T06:00:13+00:00",
+  "at": "2026-12-17T13:19:09+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -2727,13 +2726,9 @@
   ]
  },
  "Gameloft": {
-  "at": "2026-11-12T22:59:47+00:00",
-  "configs": [
-   {
-    "ats": "smartrecruiters",
-    "token": "gameloft"
-   }
-  ]
+  "at": "2026-12-17T13:19:09+00:00",
+  "configs": [],
+  "note": "aucune offre"
  },
  "Garanti BBVA": {
   "at": "2026-12-11T02:00:12+00:00",
@@ -3447,7 +3442,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-17T06:00:13+00:00",
+  "at": "2026-12-17T13:19:09+00:00",
   "configs": [
    {
     "ats": "greenhouse",
