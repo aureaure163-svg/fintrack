@@ -1030,7 +1030,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-22T15:55:44+00:00",
+  "at": "2026-12-22T21:30:56+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -2927,13 +2927,9 @@
   "configs": []
  },
  "HPS Investment Partners": {
-  "at": "2026-11-12T21:04:24+00:00",
-  "configs": [
-   {
-    "ats": "greenhouse",
-    "token": "hpsinvestmentpartners"
-   }
-  ]
+  "at": "2026-12-22T21:30:56+00:00",
+  "configs": [],
+  "note": "aucune offre"
  },
  "HQ Capital": {
   "at": "2026-12-18T05:31:23+00:00",
@@ -3445,7 +3441,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-22T15:55:44+00:00",
+  "at": "2026-12-22T21:30:56+00:00",
   "configs": [
    {
     "ats": "greenhouse",
