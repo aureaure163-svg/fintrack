@@ -1030,7 +1030,7 @@
   "configs": []
  },
  "Blackstone": {
-  "at": "2026-12-23T02:30:13+00:00",
+  "at": "2026-12-23T11:34:19+00:00",
   "configs": [
    {
     "ats": "workable",
@@ -3441,7 +3441,7 @@
   ]
  },
  "KKR": {
-  "at": "2026-12-23T02:30:13+00:00",
+  "at": "2026-12-23T11:34:19+00:00",
   "configs": [
    {
     "ats": "greenhouse",
@@ -3977,9 +3977,8 @@
   "configs": []
  },
  "Metro Bank (UK)": {
-  "at": "2026-12-16T03:46:06+00:00",
-  "configs": [],
-  "note": "aucune offre"
+  "at": "2026-12-23T11:34:19+00:00",
+  "configs": []
  },
  "Metzler": {
   "at": "2026-12-17T23:40:12+00:00",
@@ -6314,7 +6313,7 @@
   "configs": []
  },
  "Waterfall Asset Management": {
-  "at": "2026-12-16T03:46:06+00:00",
+  "at": "2026-12-23T11:34:19+00:00",
   "configs": []
  },
  "Waterfront International": {
